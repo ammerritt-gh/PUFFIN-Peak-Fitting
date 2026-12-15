@@ -124,3 +124,12 @@ export results. Strict MVVM on PySide6 + pyqtgraph.
 
 *Last updated: 2026-07-12. Folds in the former `.github/copilot-instructions.md` and*
 *`.github/agents/my-agent.md` (both deleted as antiquated).*
+
+## Declarations
+
+Read by the acs runtime (`acs-job`): the test command land runs, and the Handbook UI set this repository marks.
+
+```acs
+test-command: set PYTHONUTF8=1&& set MPLBACKEND=Agg&& set QT_QPA_PLATFORM=offscreen&& V:\APE\Science\PUFFIN\.venv\Scripts\python.exe -c "import models.model_state, models.model_specs, dataio, viewmodel.fitter_vm, worker.fit_worker" && V:\APE\Science\PUFFIN\.venv\Scripts\python.exe tests\test_bl43_loader.py && V:\APE\Science\PUFFIN\.venv\Scripts\python.exe tests\test_save_custom_model.py
+handbook-sets: ui-professional
+```
